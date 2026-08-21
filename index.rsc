@@ -1,0 +1,8 @@
+2:I["8c0f216c4604",[],"Children",1]
+3:I["15c18cfaeeff",[],"LayoutSegmentProvider",1]
+4:I["8c0f216c4604",[],"Slot",1]
+5:I["593f344dc510",[],"RedirectBoundary",1]
+:HL["/blinking-circuit-repair-center-pages/assets/index-Cw5L8TeB.css","style"]
+0:{"__route":"route:/","__interceptionContext":null,"__layoutIds":["layout:/"],"__rootLayout":"/","page:/":"$L1","layout:/":[[[["$","link","css:/blinking-circuit-repair-center-pages/assets/index-Cw5L8TeB.css",{"rel":"stylesheet","precedence":"vite-rsc/importer-resources","href":"/blinking-circuit-repair-center-pages/assets/index-Cw5L8TeB.css","data-rsc-css-href":"/blinking-circuit-repair-center-pages/assets/index-Cw5L8TeB.css"}],"$undefined"],["$","html",null,{"lang":"ko","children":["$","body",null,{"children":["$","$L2",null,{}]}]}]],null],"route:/":[[["$","meta",null,{"charSet":"utf-8"}],[["$","title","0",{"children":"깜빡이 회로 수리센터"}],["$","meta","1",{"name":"description","content":"초등 5–6학년을 위한 가상 교실 회로 진단·수리 학습 도구"}],["$","link","2",{"rel":"icon","href":"https://wbmaker2.github.io/blinking-circuit-repair-center/icon.svg"}]],[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]],["$","$L3",null,{"segmentMap":{"children":[]},"children":["$","$L4",null,{"id":"layout:/","parallelSlots":"$undefined","children":["$","$L5",null,{"children":["$","$L3",null,{"segmentMap":{"children":[]},"children":["$","$L4",null,{"id":"page:/"}]}]}]}]}]],"__layoutFlags":{"layout:/":"s"},"__artifactCompatibility":{"schemaVersion":1,"graphVersion":"app-route-graph:4uhn5s1wvoptc","deploymentVersion":"14f431cd-3215-4f01-953c-4a20f18c952d","appElementsSchemaVersion":1,"rscPayloadSchemaVersion":1,"rootBoundaryId":"/","renderEpoch":null}}
+6:I["ece8bbac2730",[],"default",1]
+1:["$","$L6",null,{}]
